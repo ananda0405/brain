@@ -46,5 +46,37 @@
     "category": "marketing",
     "source": "ezerai",
     "verified": true
+  },
+  {
+    "id": "n17967952404616920",
+    "text": "# 스킬: 🎬 후킹 분석기\n본인 채널 최근 영상의 첫 30초 후킹 패턴을 자동 분석.\n실행 가능한 파이썬 스킬: <run>python3 \"C:\\Users\\SMC\\Desktop\\connectai\\connect-ai-packs\\스킬\\youtube\\hook_analyzer.py\"</run>",
+    "tags": [
+      "스킬",
+      "후킹",
+      "run",
+      "분석기",
+      "본인",
+      "채널"
+    ],
+    "ts": 1796795240463,
+    "category": "marketing",
+    "source": "ezerai",
+    "verified": true
+  },
+  {
+    "id": "n17968009073959286",
+    "text": "# 디자인 가이드: MasterClass 다크 스타일\n테마 dark · 강조색 #e32652. 디자인 작업 시 이 토큰을 따라라. 파일: C:\\Users\\SMC\\Desktop\\connectai\\connect-ai-packs\\디자인\\masterclass-dark\\DESIGN.md\n\n# 핵심 요약 (코다리가 화면 만들 때 반드시 지킬 것)\n- 테마: 어두운 화면(다크). 밝은 배경 금지.\n- 배경: 페이지 #222326, 섹션/푸터 #000000, 카드 #272c33, 탭/모듈 #0d0d0e\n- 글자: 기본 #ffffff, 보조 #9ea0a9, 본문 연한색 #d4d5d9\n- 주요 버튼: 배경 #e32652, 글자 #ffffff, 모서리 8px, 안쪽 여백 12px 16px\n- 보조 강조: #dcff00(선택 상태), #eed37f(강조 테두리). 강조색 여러 개를 붙여 쓰지 말 것\n- 글꼴: 본문 Inter(Sohne 대체), 큰 제목 Oswald/Anton 64~80px 좁은 자간\n- 간격: 4px 단위(4/8/12/16/24/32/48/64). 섹션 사이 64px, 카드 안 여백 48px\n- 모서리: 카드·버튼 8px, 배지 20px, 입력칸 0px. 20px 넘는 둥근 모서리 금지\n- 그림자 대신 안쪽 테두리: inset 0 0 0 2px #949aa4 (포커스)\n- 레이아웃: 가운데 정렬 최대폭, 왼쪽 제목 + 오른쪽 큰 이미지 히어로\n\n---\n# MasterClass — Style Reference\n> Midnight Stage Presence\n\n**Theme:** dark\n**Source:** https://www.masterclass.com\n**Category:** education / premium streaming\n**Origin:** Refero Styles (https://styles.refero.design/)\n\nMasterClass employs a dark, cinematic UI, reminiscent of a premium streaming platform. Dominant blacks and deep charcoals create a sophisticated environment, allowing vibrant accents to punctuate interactive elements and brand moments. Typography is bold and confident, commanding attention within the high-contrast setting. Component surfaces are subtle, often inset, maintaining a flat aesthetic that emphasizes content and celebrity figures over overt ornamentation.\n\n## Tokens — Colors\n\n| Name | Value | Token | Role |\n|------|-------|-------|------|\n| Pitch Black | `#000000` | `--color-pitch-black` | Primary background for footers and expansive content sections, subtle borders, text for badges |\n| Charcoal Canvas | `#222326` | `--color-charcoal-canvas` | Default page background, card backgrounds |\n| Graphite Base | `#0d0d0e` | `--color-graphite-base` | Background for subtle surface differentiation, text buttons, and darker borders |\n| Deep Slate | `#272c33` | `--color-deep-slate` | Card backgrounds, button backgroun",
+    "tags": [
+      "masterclass",
+      "dark",
+      "color",
+      "디자인",
+      "배경",
+      "카드"
+    ],
+    "ts": 1796800907413,
+    "category": "design",
+    "source": "ezerai",
+    "verified": true
   }
 ]
